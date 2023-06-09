@@ -22,12 +22,12 @@ sudo update-alternatives --install /usr/bin/llvm-windres llvm-windres /usr/bin/l
 
 cd curl-for-win
 # git checkout fnx/v8.1.x
-git checkout v8.1.2_3+fnx1
+git checkout v8.1.2_3+fnx2
 git pull origin
 
 git clean -df
 CW_JOBS="$(nproc)" \
 CW_CONFIG=main-x86-fnx-noh3 \
-CW_REVISION=3+fnx1 \
+CW_REVISION=3+fnx2 \
 ./_build.sh
 ```
